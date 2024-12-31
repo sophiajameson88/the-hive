@@ -1,7 +1,5 @@
 import useSWR from "swr";
 
-import { useSolanaWallets } from "@privy-io/react-auth/solana";
-
 export const useSwapData = ({ 
     inputMint, 
     outputMint, 
