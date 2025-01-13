@@ -2,10 +2,10 @@ import React from 'react';
 
 import { Skeleton } from '@/components/ui';
 
-import type { JupiterTokenData } from '@/types';
+import type { Token } from '@/db/types';
 
 interface TokenDisplayProps {
-    tokenData: JupiterTokenData | null;
+    tokenData: Token | null;
     isLoading: boolean;
     amount?: number;
     decimals?: number;
