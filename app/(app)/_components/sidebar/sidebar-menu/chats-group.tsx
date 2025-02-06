@@ -44,20 +44,20 @@ const ChatsGroup: React.FC = () => {
     return (
         <Collapsible className="group/collapsible" open={isOpen} onOpenChange={setIsOpen}>
             <SidebarMenuItem>
-                <CollapsibleTrigger 
-                    asChild
-                >
-                    <SidebarMenuButton 
-                        className="justify-between w-full"
-                        isActive={pathname.includes('/chat')}
+                <Link href='/chat'>
+                    <CollapsibleTrigger 
+                        asChild
                     >
-                        <div className="flex items-center justify-between w-full">
-                            <div className="flex items-center gap-2">
-                                <MessageSquare className="h-4 w-4" />
-                                <h1 className="text-sm font-semibold">Chats</h1>
-                            </div>
-                            <div className="flex items-center gap-2">
-                                <Link href='/chat'>
+                        <SidebarMenuButton 
+                            className="justify-between w-full"
+                            isActive={pathname.includes('/chat')}
+                        >
+                            <div className="flex items-center justify-between w-full">
+                                <div className="flex items-center gap-2">
+                                    <MessageSquare className="h-4 w-4" />
+                                    <h1 className="text-sm font-semibold">Chats</h1>
+                                </div>
+                                <div className="flex items-center gap-2">
                                     <div 
                                         onClick={() => {
                                             resetChat();
@@ -69,14 +69,14 @@ const ChatsGroup: React.FC = () => {
                                     >
                                         <Icon name='Plus' />
                                     </div>
-                                </Link>
-                                <ChevronDown 
-                                    className="h-[14px] w-[14px] transition-transform group-data-[state=open]/collapsible:rotate-180 text-neutral-500 dark:text-neutral-500" 
-                                />
+                                    <ChevronDown 
+                                        className="h-[14px] w-[14px] transition-transform group-data-[state=open]/collapsible:rotate-180 text-neutral-500 dark:text-neutral-500" 
+                                    />
+                                </div>
                             </div>
-                        </div>
-                    </SidebarMenuButton>
-                </CollapsibleTrigger>
+                        </SidebarMenuButton>
+                    </CollapsibleTrigger>
+                </Link>
                 <CollapsibleContent>
                     <SidebarMenuSub className="flex-1 overflow-hidden relative flex flex-col">
                         {
