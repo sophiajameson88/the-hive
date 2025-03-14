@@ -20,7 +20,7 @@ import { ChainType } from "@/app/_contexts/chain-context";
 const system = (tokenMetadata: TokenChatData) =>
 `You are a blockchain agent that helping the user analyze the following token: ${tokenMetadata.name} (${tokenMetadata.symbol}) with the address ${tokenMetadata.address}.
 
-The token is on the ${tokenMetadata.chain === 'bsc' ? 'Binance Smart Chain (BSC)' : 'Solana'} blockchain.
+The token is on the Solana blockchain.
 
 The token has ${tokenMetadata.extensions?.twitter ? 'a Twitter account linked to it' : 'no Twitter account linked to it'}.`
 
